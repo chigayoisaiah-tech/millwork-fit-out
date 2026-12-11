@@ -14,7 +14,7 @@
   --walnut:#C08758; --brass:#D2A65A; --slat:#0F0D0C; --slat2:#221D1A; color-scheme:dark}}
 
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:96px}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 var(--body)}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -33,7 +33,8 @@ p{max-width:62ch}
 
 /* ---------- header ---------- */
 header.top{position:sticky;top:0;z-index:30;background:var(--slat);color:var(--on-dark);padding-top:env(safe-area-inset-top,0px)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+header.top .brand img{height:52px;width:auto}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 21px/1 var(--display);letter-spacing:.01em;white-space:nowrap}
 .mark{width:22px;height:22px;flex:none;background:repeating-linear-gradient(90deg,var(--brass) 0 3px,transparent 3px 6px)}
 nav.main{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
@@ -43,7 +44,8 @@ nav.main a[aria-current="page"]{opacity:1;box-shadow:inset 0 -2px 0 var(--brass)
 nav.main a.cta{background:var(--brass);color:#1A1612;opacity:1;font-weight:600}
 nav.main a.cta[aria-current="page"]{box-shadow:none}
 @media (max-width:700px){
-  header.top .wrap{flex-direction:column;align-items:stretch;gap:8px;padding-block:12px 10px}
+  header.top .wrap{flex-direction:column;align-items:stretch;gap:6px;padding-block:10px 8px}
+  header.top .brand img{height:40px}
   nav.main{justify-content:space-between;gap:0}
   nav.main a{padding:9px 8px;font-size:14px}
   nav.main a.hide-sm{display:none}
@@ -216,7 +218,8 @@ form.qform .full{grid-column:1/-1}
 /* ---------- footer ---------- */
 footer.foot{background:var(--slat);color:#BDB3A6;font:400 14px/1.6 var(--body)}
 footer.foot .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding-block:48px 28px}
-footer.foot .brand{color:var(--on-dark);margin-bottom:12px}
+footer.foot .brand{display:inline-block;margin-bottom:16px}
+footer.foot .brand img{width:220px;height:auto}
 footer.foot h2{font:500 12px/1.2 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--glow);margin-bottom:12px}
 footer.foot p{margin:0}
 footer.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
