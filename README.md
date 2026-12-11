@@ -28,4 +28,6 @@ The form has two buttons:
 
 ## Hosting
 
-Plain HTML, CSS and JS with no build step. It runs on GitHub Pages, Netlify or any free static host.
+Hosted on GitHub Pages at https://millworkfitout.co.za (the `CNAME` file holds the domain).
+DNS at GoDaddy: four A records for `@` pointing to GitHub Pages (185.199.108.153, 185.199.109.153,
+185.199.110.153, 185.199.111.153) and a CNAME for `www` pointing to `chigayoisaiah-tech.github.io`.
